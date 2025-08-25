@@ -11,7 +11,7 @@ const Requests = () => {
 
   const reviewRequest = async (status, _id) => {
     try {
-      const res = await axios.post(`${BASE_URL}request/review/${status}/${_id}`, {}, {
+      const res = await axios.post(`${BASE_URL}/request/review/${status}/${_id}`, {}, {
         withCredentials: true,
       });
       dispatch(removeRequest(_id));
@@ -24,7 +24,7 @@ const Requests = () => {
 
   const fetchRequest = async () => {
     try{
-      const res = await axios.get(`${BASE_URL}user/request`, {
+      const res = await axios.get(`${BASE_URL}/user/request`, {
         withCredentials: true,
       });
       dispatch(addRequest(res?.data?.recievedConnectionRequest));

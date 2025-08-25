@@ -11,7 +11,7 @@ const UserCard = ({user}) => {
 
     const sendRequest=async(status, userId)=>{
         try{
-            await axios.post(`${BASE_URL}request/send/${status}/${userId}`, {}, {
+            await axios.post(`${BASE_URL}/request/send/${status}/${userId}`, {}, {
                 withCredentials: true,
             });
             dispatch(removeFeed(userId));

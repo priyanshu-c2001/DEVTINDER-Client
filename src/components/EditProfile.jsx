@@ -19,7 +19,7 @@ const EditProfile = ({ user }) => {
     const saveProfile = async () => {
         setError('');
         try {
-            const res = await axios.patch(`${BASE_URL}profile/edit`, {
+            const res = await axios.patch(`${BASE_URL}/profile/edit`, {
                 firstName,
                 lastName,
                 photoUrl,
