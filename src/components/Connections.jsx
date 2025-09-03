@@ -15,7 +15,7 @@ const Connections = () => {
             dispatch(addConnections(res?.data?.data));
         }
         catch(err){
-            
+            console.error(err);
         }
     }
 
